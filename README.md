@@ -1,7 +1,7 @@
 # Patient Record Viewer (React + Supabase)
 
 A small end-to-end app: staff log in, then view/add/delete patient records.
-Built to practice exactly what an EHR-style role needs: React frontend + Supabase auth/database + GitHub workflow.
+Built to practice exactly what an EHR-style role needs: React frontend + Supabase auth/database + GitHub workflow init .
 
 ## What it does
 - Sign up / sign in with Supabase Auth
